@@ -1,0 +1,48 @@
+<resources>
+    <!-- Assigns-->
+    <string name="app_name">Black Jack</string>
+    <string name="author">Alex Toapanta</string>
+    <string name="developer">Developer for:</string>
+    <string name="version">Version 1.0.0</string>
+
+    <!-- Fases-->
+    <string name="title">Black Jack</string>
+    <string name="intro_subtitle">Settings</string>
+    <string name="intro_Name">Name:</string>
+    <string name="intro_Money">Money:</string>
+    <string name="intro_MinBet">Min Bet:</string>
+    <string name="intro_background">Background</string>
+    <string name="intro_green">Green</string>
+    <string name="intro_brown">Brown</string>
+    <string name="intro_logo">Show Logo</string>
+    <string name="intro_cancel">Cancel</string>
+    <string name="intro_ok">OK</string>
+
+    <!-- Spinner values-->
+    <string-array name="challenge_spinner">
+        <item>1000</item>
+        <item>500</item>
+        <item>100</item>
+        <item>50</item>
+    </string-array>
+
+    <string-array name="money_spinner">
+        <item>5000</item>
+        <item>4000</item>
+        <item>3000</item>
+        <item>2000</item>
+        <item>1000</item>
+        <item>500</item>
+        <item>300</item>
+        <item>100</item>
+        <item>50</item>
+    </string-array>
+
+    <string-array name="bet_spinner">
+        <item>50</item>
+        <item>100</item>
+        <item>300</item>
+        <item>500</item>
+    </string-array>
+
+</resources>

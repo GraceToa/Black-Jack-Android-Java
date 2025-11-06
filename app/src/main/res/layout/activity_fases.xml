@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fasesfrontone"
+    tools:context=".FasesActivity">
+
+    <TextView
+        android:id="@+id/titleTextView"
+        android:layout_width="142dp"
+        android:layout_height="37dp"
+        android:text="BLACK JACK"
+        android:textSize="22sp"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toTopOf="@+id/iconDealer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.522"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <ImageView
+        android:id="@+id/iconDealer"
+        android:layout_marginBottom="10dp"
+        android:layout_width="80dp"
+        android:layout_height="70dp"
+        android:src="@drawable/dealericon"
+        app:layout_constraintBottom_toTopOf="@+id/linearLayoutDealer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="MissingConstraints" />
+
+    <LinearLayout
+        android:id="@+id/linearLayoutDealer"
+        android:layout_width="400dp"
+        android:layout_height="125dp"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/borderbox"
+        app:layout_constraintBottom_toTopOf="@+id/scoreDealer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="MissingConstraints" >
+
+        <ImageView
+            android:id="@+id/imageView1D"
+            android:layout_width="65dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp" />
+
+        <ImageView
+            android:id="@+id/imageView2D"
+            android:layout_width="65dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp" />
+
+        <ImageView
+            android:id="@+id/imageView3D"
+            android:layout_width="65dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp" />
+
+        <ImageView
+            android:id="@+id/imageView4D"
+            android:layout_width="65dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp" />
+
+        <ImageView
+            android:id="@+id/imageView5D"
+            android:layout_width="63dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/challegueTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="34dp"
+        android:layout_marginTop="10dp"
+        android:text="Challenge"
+        android:textSize="24sp"
+        android:textColor="@color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayoutDealer"
+        />
+
+    <LinearLayout
+        android:id="@+id/challengeValueEditText"
+        android:layout_width="139dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="34dp"
+        android:layout_marginBottom="29dp"
+        app:layout_constraintBottom_toTopOf="@+id/messageResultGame"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <Spinner
+            android:id="@+id/challengeSpinner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/scoreDealer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/border"
+        android:padding="22dp"
+        android:text="0"
+        android:textSize="18dp"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toTopOf="@+id/messageResultGame"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.482"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="MissingConstraints" />
+
+    <TextView
+        android:id="@+id/challengeValueTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$6000"
+        android:textSize="28sp"
+        android:textColor="@color/colorYellow"
+        android:layout_gravity="center"
+        android:shadowColor="#000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="2"
+        android:layout_marginEnd="75dp"
+
+        app:layout_constraintBottom_toTopOf="@+id/messageResultGame"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayoutDealer"/>
+
+    <TextView
+        android:id="@+id/messageResultGame"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:textSize="18dp"
+        android:textColor="@android:color/white"
+        android:textStyle="bold|italic"
+        android:padding="8dp"
+        android:shadowColor="#000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="2"
+        android:letterSpacing="0.1"
+        android:lineSpacingExtra="4dp"
+        android:textAlignment="center"
+        android:typeface="sans"
+        android:fontFamily="serif"
+        app:layout_constraintBottom_toTopOf="@+id/totalMoneyIIconLinearL"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/totalMoneyIIconLinearL"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp"
+        app:layout_constraintBottom_toTopOf="@+id/scorePlayer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/totalMoneyPlayerTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="$5000"
+            android:textSize="28sp"
+            android:textColor="@color/colorGreen"
+            android:layout_gravity="center"
+            android:shadowColor="#000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2"
+            android:layout_marginLeft="34dp"
+            android:layout_marginRight="70dp"/>
+
+        <ImageView
+            android:id="@+id/iconPlayer"
+            android:layout_width="70dp"
+            android:layout_height="80dp"
+            android:layout_marginRight="50dp"
+            android:src="@drawable/playericon"
+            />
+
+        <ImageView
+            android:id="@+id/iconCopa"
+            android:layout_width="70dp"
+            android:layout_height="80dp"
+            android:alpha="0.3"
+            android:src="@drawable/copa"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/moneyTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="34dp"
+        android:layout_marginTop="10dp"
+        android:text="Money"
+        android:textSize="24dp"
+        android:textColor="@color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/totalMoneyIIconLinearL" />
+
+    <LinearLayout
+        android:id="@+id/moneyValueEditText"
+        android:layout_width="139dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="34dp"
+        android:layout_marginBottom="29dp"
+        app:layout_constraintBottom_toTopOf="@+id/boxPlayerLinearL"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <Spinner
+            android:id="@+id/moneySpinner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/scorePlayer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="153dp"
+        android:layout_marginBottom="24dp"
+        android:text="0"
+        android:textSize="18dp"
+        android:textColor="@color/white"
+        android:background="@drawable/border"
+        android:padding="22dp"
+        app:layout_constraintBottom_toTopOf="@+id/boxPlayerLinearL"
+        app:layout_constraintEnd_toStartOf="@+id/betTextView"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/moneyTextView" />
+
+    <TextView
+        android:id="@+id/betTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="75dp"
+        android:text="Bet"
+        android:textSize="24dp"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toTopOf="@+id/betSpinnerLinearL"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/totalMoneyIIconLinearL" />
+
+    <LinearLayout
+        android:id="@+id/betSpinnerLinearL"
+        android:layout_width="139dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="300dp"
+        android:layout_marginBottom="24dp"
+        app:layout_constraintBottom_toTopOf="@+id/boxPlayerLinearL"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <Spinner
+            android:id="@+id/betSpinner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center" />
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/boxPlayerLinearL"
+        android:layout_width="400dp"
+        android:layout_height="125dp"
+        android:layout_marginBottom="34dp"
+        android:background="@drawable/borderbox"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/view3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.52"
+        app:layout_constraintStart_toStartOf="parent" >
+
+        <ImageView
+            android:id="@+id/imageView1P"
+            android:layout_width="65dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp" />
+
+        <ImageView
+            android:id="@+id/imageView2P"
+            android:layout_width="65dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp" />
+
+        <ImageView
+            android:id="@+id/imageView3P"
+            android:layout_width="65dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp" />
+
+        <ImageView
+            android:id="@+id/imageView4P"
+            android:layout_width="65dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp" />
+
+        <ImageView
+            android:id="@+id/imageView5P"
+            android:layout_width="63dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/view3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="64dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:id="@+id/rePlayBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Replay"
+            android:enabled="false"
+            android:layout_marginRight="12dp" />
+
+        <Button
+            android:id="@+id/cardBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Card"
+            android:layout_marginRight="12dp"/>
+
+        <Button
+            android:id="@+id/standBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stand"
+             />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
